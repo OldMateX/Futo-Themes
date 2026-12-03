@@ -10,14 +10,13 @@ Black-and-white, square-keyed themes for [FUTO Keyboard](https://keyboard.futo.o
 |---|---|---|
 | **E-Ink_7** | Yes (9-slice border PNGs) | White keys with black outlines. Functional keys get a heavier outline, enter and active shift are solid black, as are held keys. Transparency at top of keys prevents top row being cropped on Hanvon Clear7. |
 | **E-Ink_Black** | No, colours only | White keys on a black surface, so the gaps between keys form the outlines. Square corners come from `roundedness = 0`. Scales to any screen. |
-Both use [NV Jost Regular](https://github.com/nicoverbruggen/ebook-fonts).
+
+Font: both use [NV Jost Regular](https://github.com/nicoverbruggen/ebook-fonts).
 
 ## Installing
 
-1. Download the theme's `.zip` from this repo.
-2. Open the [FUTO theme editor](https://keyboard.futo.tech/theme-editor) and choose **File > Import**.
-3. Check the preview and make sure there are no errors (especially contrast errors).
-4. Use or publish it from there. FUTO's [theme docs](https://docs.keyboard.futo.tech/theme/advanced) cover the rest.
+1. Download the theme's `.zip` from this repo or [Official Futo Themes](https://keyboard-themes.futo.tech/)
+2. Open the FUTO keyboard settings on your device and choose **'Theme'** and tap **'+'** to **'add new theme'**.
 
 ## Making the keyboard shorter
 
@@ -38,7 +37,7 @@ A theme is a `theme.txt` plus any images and a font, zipped together.
 - `primary` is the focused long-press option, and I believe it is also the swipe trail colour.
 - `keyboard_container_pressed` is the fill of a pressed key.
 
-**Custom borders (E-Ink Square)**
+**Custom borders (E-Ink_7)**
 - A matchrule picks which keys get which image. **Only the first matching rule applies**, so more specific rules (anything with `pressed`) go above general ones.
 - Selectors used here: `normal` (letters), `functional` (darker keys), `action` (enter), `stickyon` (active shift), `spacebar`, `popup`, `morekeysbox`, `morekey`, `pressed`.
 - In each `[[asset.border]]` block, `foreground_tint` is the label and icon colour on that key. If a label vanishes, it probably matches the key fill.
