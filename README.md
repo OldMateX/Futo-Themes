@@ -8,11 +8,9 @@ Black-and-white, square-keyed themes for [FUTO Keyboard](https://keyboard.futo.o
 
 | Theme | Uses images? | Look |
 |---|---|---|
-| **E-Ink_7** | Yes (9-slice border PNGs) | White keys with black outlines. Functional keys get a heavier outline, enter and active shift are solid black, and held keys invert. |
-
+| **E-Ink_7** | Yes (9-slice border PNGs) | White keys with black outlines. Functional keys get a heavier outline, enter and active shift are solid black, as are held keys. Transparency at top of keys prevents top row being cropped on Hanvon Clear7. |
 | **E-Ink_Black** | No, colours only | White keys on a black surface, so the gaps between keys form the outlines. Square corners come from `roundedness = 0`. Scales to any screen. |
 Both use [NV Jost Regular](https://github.com/nicoverbruggen/ebook-fonts).
-
 
 ## Installing
 
